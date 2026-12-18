@@ -1,0 +1,22 @@
+{
+  "name": "holingo",
+  "version": "1.0.0",
+  "description": "HoLingo kelime oyunu",
+  "main": "main.js",
+  "author": "Serkan Holep",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win portable"
+  },
+  "devDependencies": {
+    "electron": "^31.7.7",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.holingo.game",
+    "productName": "HoLingo",
+    "files": ["main.js", "www/**/*", "build/icon.png"],
+    "win": { "target": "portable", "icon": "build/icon.png" },
+    "portable": { "artifactName": "HoLingo.exe" }
+  }
+}
